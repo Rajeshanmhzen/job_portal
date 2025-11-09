@@ -1,0 +1,2 @@
+# Exclude Prisma generated files from security scans
+src/generated/prisma/
